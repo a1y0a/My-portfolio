@@ -1,0 +1,51 @@
+body {
+  scroll-behavior: smooth;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.brand-gradient {
+  background: linear-gradient(45deg, #f1f1f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+.section-title {
+  font-weight: 700;
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+#projects h2 {
+  font-size: 2.5rem;
+}
+
+.card img {
+  object-fit: cover;
+  height: 220px;
+  border-top-left-radius: .5rem;
+  border-top-right-radius: .5rem;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  transition: 0.3s;
+}
+
+.skill-card h5 {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.skill-card:hover {
+  background: linear-gradient(135deg, #a7cdf9);
+  color: #fff;
+  transform: translateY(-4px);
+  transition: 0.3s;
+}
+
+footer {
+  font-size: 0.9rem;
+}
